@@ -28,7 +28,7 @@ const Services: React.FC = () => {
           <div className="glass p-1 rounded-[32px] overflow-hidden group bg-white dark:bg-white/5 backdrop-blur-md border border-slate-200 dark:border-white/10 hover:border-blue-500 dark:hover:border-[#00f2ff] transition-all duration-300 shadow-xl dark:shadow-none">
             <div className="h-64 overflow-hidden rounded-[28px]">
                 <img 
-                src="https://i.imgur.com/kKerPFH.jpeg" 
+                src="https://i.imgur.com/YGMF789.png" 
                 alt="Socorro Especializado - Técnico verificando bateria" 
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125" 
                 />

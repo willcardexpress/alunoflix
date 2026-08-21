@@ -47,7 +47,7 @@ const Hero: React.FC = () => {
         {/* Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center w-full">
           <a 
-            href="https://wa.me/5561998345419" 
+            href="https://wa.me/5561991288864" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="bg-blue-600 dark:bg-[#00f2ff] text-white dark:text-[#050a15] px-10 py-4 rounded-full font-bold text-xs uppercase tracking-[0.15em] hover:shadow-[0_0_30px_rgba(37,99,235,0.4)] dark:hover:shadow-[0_0_30px_rgba(0,242,255,0.4)] hover:scale-105 transition-all flex items-center gap-2 min-w-[240px] justify-center"
@@ -55,7 +55,7 @@ const Hero: React.FC = () => {
             <MessageCircle size={18} /> Chamar no WhatsApp
           </a>
           <a 
-            href="#products" 
+            href="#brands" 
             className="px-10 py-4 bg-slate-200 dark:bg-white/10 text-slate-800 dark:text-white rounded-full font-bold text-xs uppercase tracking-[0.15em] hover:bg-slate-300 dark:hover:bg-white/20 transition-all min-w-[200px] text-center"
           >
             Ver Catálogo

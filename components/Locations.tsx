@@ -32,25 +32,31 @@ const Locations: React.FC = () => {
                     <div className="flex gap-4 items-start">
                         <MapPin className="text-slate-400 dark:text-gray-500 mt-1 shrink-0" size={18} />
                         <p className="text-slate-600 dark:text-gray-300 font-light leading-relaxed text-sm">
-                            Av. JK, Quadra 45, Lote 12<br />
-                            Jardim Brasília - Águas Lindas de Goiás
+                            CONJUNTO A - R. Cuiabá, 13 - Setor 01 - SETOR 01<br />
+                            Águas Lindas de Goiás - GO, 72911-000
+                        </p>
+                    </div>
+                    <div className="flex gap-4 items-start">
+                        <Phone className="text-slate-400 dark:text-gray-500 mt-1 shrink-0" size={18} />
+                        <p className="text-slate-600 dark:text-gray-300 font-light leading-relaxed text-sm">
+                            (61) 99128-8864
                         </p>
                     </div>
                     <div className="flex gap-4 items-start">
                         <Clock className="text-slate-400 dark:text-gray-500 mt-1 shrink-0" size={18} />
                         <div className="text-slate-600 dark:text-gray-300 font-light leading-relaxed text-sm">
-                            <p>Segunda a Sexta: 08h às 18h</p>
-                            <p>Sábado: 08h às 14h</p>
+                            <p><span className="font-semibold text-green-600 dark:text-green-400">Aberto</span> · Fecha 18:30</p>
+                            <p>Retirada: Agora · Termina às 18:00</p>
                         </div>
                     </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-auto">
-                    <a href="https://wa.me/5561998345419" target="_blank" rel="noreferrer" className="sm:col-span-2 py-3 bg-blue-600 dark:bg-[#00f2ff] text-white dark:text-[#050a15] rounded-xl text-[10px] font-bold uppercase tracking-widest hover:shadow-[0_0_20px_rgba(37,99,235,0.4)] dark:hover:shadow-[0_0_20px_rgba(0,242,255,0.4)] transition-all flex justify-center items-center gap-2">
+                    <a href="https://wa.me/5561991288864" target="_blank" rel="noreferrer" className="sm:col-span-2 py-3 bg-blue-600 dark:bg-[#00f2ff] text-white dark:text-[#050a15] rounded-xl text-[10px] font-bold uppercase tracking-widest hover:shadow-[0_0_20px_rgba(37,99,235,0.4)] dark:hover:shadow-[0_0_20px_rgba(0,242,255,0.4)] transition-all flex justify-center items-center gap-2">
                         <Phone size={16} /> WhatsApp
                     </a>
                     <button 
-                        onClick={() => setSelectedImage('https://i.imgur.com/ACPHTt6.jpeg')}
+                        onClick={() => setSelectedImage('https://i.imgur.com/YVV3BLr.png')}
                         className="py-3 border border-slate-300 dark:border-white/10 rounded-xl text-[10px] font-bold uppercase tracking-widest text-slate-800 dark:text-white hover:bg-slate-100 dark:hover:bg-white dark:hover:text-[#050a15] transition-all flex justify-center items-center gap-2"
                     >
                         <Store size={16} /> Ver Loja
@@ -77,21 +83,26 @@ const Locations: React.FC = () => {
                     <div className="flex gap-4 items-start">
                         <MapPin className="text-slate-400 dark:text-gray-500 mt-1 shrink-0" size={18} />
                         <p className="text-slate-600 dark:text-gray-300 font-light leading-relaxed text-sm">
-                            Quadra 02 Norte, Lote 04<br />
-                            Setor Norte - Brazlândia/DF
+                            Q 6 Quadra 06 Lote 14 Loja 01 - Setor Veredas<br />
+                            Brasília - DF, 72726-600
+                        </p>
+                    </div>
+                    <div className="flex gap-4 items-start">
+                        <Phone className="text-slate-400 dark:text-gray-500 mt-1 shrink-0" size={18} />
+                        <p className="text-slate-600 dark:text-gray-300 font-light leading-relaxed text-sm">
+                            (61) 99128-8864
                         </p>
                     </div>
                     <div className="flex gap-4 items-start">
                         <Clock className="text-slate-400 dark:text-gray-500 mt-1 shrink-0" size={18} />
                         <div className="text-slate-600 dark:text-gray-300 font-light leading-relaxed text-sm">
-                            <p>Segunda a Sexta: 08h às 18h</p>
-                            <p>Sábado: 08h às 14h</p>
+                            <p><span className="font-semibold text-green-600 dark:text-green-400">Aberto</span> · Fecha 18:00</p>
                         </div>
                     </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-auto">
-                    <a href="https://wa.me/5561998345419" target="_blank" rel="noreferrer" className="sm:col-span-2 py-3 bg-blue-600 dark:bg-[#00f2ff] text-white dark:text-[#050a15] rounded-xl text-[10px] font-bold uppercase tracking-widest hover:shadow-[0_0_20px_rgba(37,99,235,0.4)] dark:hover:shadow-[0_0_20px_rgba(0,242,255,0.4)] transition-all flex justify-center items-center gap-2">
+                    <a href="https://wa.me/5561991288864" target="_blank" rel="noreferrer" className="sm:col-span-2 py-3 bg-blue-600 dark:bg-[#00f2ff] text-white dark:text-[#050a15] rounded-xl text-[10px] font-bold uppercase tracking-widest hover:shadow-[0_0_20px_rgba(37,99,235,0.4)] dark:hover:shadow-[0_0_20px_rgba(0,242,255,0.4)] transition-all flex justify-center items-center gap-2">
                         <Phone size={16} /> WhatsApp
                     </a>
                     <button 
@@ -100,7 +111,7 @@ const Locations: React.FC = () => {
                     >
                         <Store size={16} /> Ver Loja
                     </button>
-                    <a href="#" className="py-3 border border-slate-300 dark:border-white/10 rounded-xl text-[10px] font-bold uppercase tracking-widest text-slate-800 dark:text-white hover:bg-slate-100 dark:hover:bg-white dark:hover:text-[#050a15] transition-all flex justify-center items-center gap-2">
+                    <a href="https://www.google.com/maps/dir//Volts+Baterias,+Q+6+Quadra+06+Lote+14+Loja+01+-+Setor+Veredas,+Bras%C3%ADlia+-+DF,+72726-600/@-15.1683627,-48.288523,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x935bb7607154b775:0x37d7c0efbf6adc20!2m2!1d-48.2003574!2d-15.6675228?entry=ttu&g_ep=EgoyMDI2MDgxNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noreferrer" className="py-3 border border-slate-300 dark:border-white/10 rounded-xl text-[10px] font-bold uppercase tracking-widest text-slate-800 dark:text-white hover:bg-slate-100 dark:hover:bg-white dark:hover:text-[#050a15] transition-all flex justify-center items-center gap-2">
                         <Navigation size={16} /> Ver no Mapa
                     </a>
                 </div>
